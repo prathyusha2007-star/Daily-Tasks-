@@ -1,0 +1,20 @@
+body{
+    background-color: cornsilk;
+    color: blueviolet;
+    text-align: center;
+    padding: auto;
+}
+input{
+    background-color: antiquewhite
+    color(srgb red green blue);
+    cursor:text;
+
+}
+button{
+    background-color: aqua;
+    color: black;
+}
+button:hover{
+    background-color: forestgreen;
+    cursor: pointer;
+}
